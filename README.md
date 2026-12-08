@@ -169,4 +169,4 @@ while i < n:
 ```
 
 > [!IMPORTANT]
-> Còn lại tất cả bài trong `Chuyên đề học tập Tin học 11 - Khoa học máy tính` và `Chuyên đề học tập Tin học 12 - Khoa học máy tính` đi chuyên sâu vào cấu trúc dữ liệu và giải thuật như là thuật toán chia để trị và cây nhị phân.
+> Còn lại tất cả bài trong **Chuyên đề học tập Tin học 11 - Khoa học máy tính** và **Chuyên đề học tập Tin học 12 - Khoa học máy tính** đi chuyên sâu vào cấu trúc dữ liệu và giải thuật như là thuật toán chia để trị và cây nhị phân.
